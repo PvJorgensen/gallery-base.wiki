@@ -1,0 +1,32 @@
+## Variabler
+    myImage en array der indeholder relative url til billeder i img mappen husk relativ til HTML filen.
+    myApp reference til app dom element
+
+# Funtioner
+## pageload event
+    Kalder generateGrid
+
+## generateGrid
+    kald clearApp
+    looper gennem myImages og sender url til createCard
+
+## createCard
+    kræver en url
+    opretter et article tag
+    i article tag skal der oprettes et img tag med src fra tilsendt url
+    add article til app dom element
+    tilføj event listner der kan det som er beskrevet i clickSmall
+
+## clickSmall
+    kræver et event eller skal være eventlistner
+    find url på det klikkede image
+    send url til build big
+
+## buildBig
+    kræver url
+    kald clearApp
+    byg article eleent med img element med src fra url
+    tilføj event listner til billede med click der kalder generateGrid
+
+## clearApp
+    slet alt html i app elementet
